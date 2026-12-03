@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wafaa — 21 Days</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="stars" id="stars"></div>
+<div class="aurora a1"></div><div class="aurora a2"></div>
+<div class="hearts" id="hearts"></div>
+
+<section id="gate" class="gate">
+  <div class="gate-card">
+    <div class="orb">♡</div>
+    <div class="tiny">PRIVATE · FOR WAFAA</div>
+    <h1>وفاء…<br><span>الحكاية دي ليكي لوحدك.</span></h1>
+    <p>اكتبي تاريخ ميلادك عشان تفتحيها</p>
+    <form id="gateForm" autocomplete="off">
+      <input id="pw" type="password" inputmode="numeric" placeholder="DD / MM / YYYY" aria-label="password">
+      <button type="submit">افتحي 🤍</button>
+    </form>
+    <div class="err" id="err"></div>
+    <div class="cd-mini">باقي على يوم ميلادك <b id="cdMini">--</b> يوم</div>
+  </div>
+</section>
+
+<main id="app" class="hidden">
+<section class="opening" id="opening">
+  <div class="tiny">PRIVATE MEMORY · 21 DAYS</div>
+  <div class="orb big">♡</div>
+  <div class="opening-line">وفاء...</div>
+  <h1>في حكاية صغيرة<br><span>نفسي احكيهالك.</span></h1>
+  <p>مش مجرد رسايل ولا مجرد صور.<br>دي كل الحاجات اللي فضلت جوايا من أول ما عرفتك.</p>
+  <button class="start-btn" id="startBtn">ابدئي الحكاية 🤍</button>
+  <div class="hint">خدي وقتك… واضغطي كمّل براحتك.</div>
+</section>
+
+<section class="story hidden" id="story">
+  <header class="story-top">
+    <div class="profile"><div class="avatar">W</div><div><strong>Wafaa</strong><small>our little story · 21 days</small></div></div>
+    <div class="counter"><span id="counter">01</span> / 14</div>
+  </header>
+  <div class="scroll-progress"><span id="progress"></span></div>
+  <div class="messages" id="messages"></div>
+  <div class="story-controls">
+    <button id="nextBtn">كمّل ↓</button>
+    <button id="finishBtn" class="hidden">انهاء الحكاية ♡</button>
+  </div>
+</section>
+
+<section class="ending hidden" id="ending">
+  <div class="tiny">OUR TIMELINE</div>
+  <h2>محطات <span>حكايتنا</span></h2>
+  <div class="timeline">
+    <div class="tl"><i></i><b>2 / 9 / 2026</b><span>قعدة التعارف</span></div>
+    <div class="tl"><i></i><b>24 / 9 / 2026</b><span>قعدة الاتفاق</span></div>
+    <div class="tl"><i></i><b>9 / 10 / 2026</b><span>قراءة الفاتحة</span></div>
+    <div class="tl"><i></i><b>26 / 11 / 2026</b><span>الخطوبة 💍</span></div>
+    <div class="tl last"><i></i><b>12 / 12 / 2026</b><span>عيد ميلادك 🎂</span></div>
+  </div>
+
+  <div class="tiny">PHOTO MOMENTS</div>
+  <h2>لحظات <span>جميلة</span></h2>
+  <div class="gallery" id="gallery"></div>
+
+  <div class="countdown-box">
+    <div class="tiny">COUNTDOWN TO YOUR BIRTHDAY · 12 DEC</div>
+    <div class="cd" id="cd"></div>
+  </div>
+
+  <div class="final-photo tilt" id="finalPhoto">
+    <img src="photos/1.jpeg" alt="Wafaa" onerror="document.getElementById('finalPhoto').remove()"><div class="shine"></div>
+    <div class="photo-caption">my favorite person 🤍</div>
+  </div>
+  <div class="final-quote">"بجد انتي قمر… وربنا يديمك ليا." 🤍</div>
+  <p class="fin">من أول نظرة لأول كلام لأول اعتراف لحد الـ21 يوم دول… كل حاجة حصلت بينا بقت من الحاجات اللي مستحيل أنساها.</p>
+  <button class="replay" id="replay">نعيشها من الأول ♡</button>
+</section>
+</main>
+<div id="lb" class="lb hidden"><img id="lbImg" alt=""></div>
+<audio id="bgMusic" preload="auto" loop><source src="music.mp3" type="audio/mpeg"></audio>
+<script src="script.js"></script>
+</body>
+</html>
