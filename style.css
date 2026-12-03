@@ -100,3 +100,6 @@ button:hover{transform:translateY(-2px)}
 .g::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 35%,rgba(255,255,255,.3) 50%,transparent 65%);transform:translateX(-120%);animation:swp 4.5s infinite}
 .lb{position:fixed;inset:0;z-index:99;background:rgba(0,0,0,.9);display:grid;place-items:center}
 .lb img{max-width:92vw;max-height:90vh;border-radius:16px;border:2px solid var(--gold)}
+
+.counter,.message-meta{direction:ltr;unicode-bidi:isolate}.message-meta{text-align:right}
+.tl b{direction:ltr;unicode-bidi:isolate;text-align:right}
