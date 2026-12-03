@@ -38,6 +38,7 @@ const messages=[
  {time:"MY HONEST CONFESSION",side:"left",text:"أنا مهقولش كلام كتير ولا هوعدك بالدنيا كلها.",sub:"بس هقولك حاجة صادقة: أنا مبسوط إنك دخلتي حياتي، ومبسوط أكتر إن كل ده حصل بالطريقة دي."},
  {time:"ONE LAST MESSAGE",side:"right",text:"انتي بجد أحلى صدفة حصلت في حياتي.",sub:"وربنا يديمك ليا ويديم بينا كل حاجة حلوة ويخلي الـ21 يوم دول مجرد بداية لحاجات كتير أحلى جاية. 🤍",pic:"kb frame",ph:6,cap:"♡"}
 ];
+$("total").textContent=String(messages.length).padStart(2,"0");
 let index=0,started=false,locked=false;
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 async function typeText(el,t,sp){el.textContent="";for(const c of t){el.textContent+=c;await sleep(sp)}}
